@@ -203,7 +203,10 @@ html[lang="es"] .lang-toggle [data-lang="es"] { background: linear-gradient(135d
   margin: 1.5rem 0; padding: 1rem 1.4rem; border-left: 5px solid var(--violet); background: rgba(255, 255, 255, .7);
   border-radius: 0 18px 18px 0; font-size: 1.1rem;
 }
-.manifest-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+.manifest-actions { display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; }
+.play-badge { display: inline-block; line-height: 0; border-radius: 8px; }
+.play-badge img { display: block; width: 190px; max-width: 100%; height: auto; }
+.play-badge:focus-visible { outline: 3px solid var(--purple); outline-offset: 3px; }
 .manifest-img img { border-radius: 28px; transform: rotate(3deg); box-shadow: 0 25px 50px -20px rgba(46, 16, 101, .45); transition: transform .4s; }
 .manifest-img img:hover { transform: rotate(0) scale(1.03); }
 .note-output {
