@@ -207,11 +207,8 @@ html[lang="es"] .lang-toggle [data-lang="es"] { background: linear-gradient(135d
 .play-badge { display: inline-block; line-height: 0; border-radius: 8px; }
 .play-badge img { display: block; width: 190px; max-width: 100%; height: auto; }
 .play-badge:focus-visible { outline: 3px solid var(--purple); outline-offset: 3px; }
-.play-cta { position: relative; width: fit-content; }
+.play-cta { width: fit-content; }
 .play-nudge { display: block; margin: .25rem 0 0 .4rem; color: var(--hot-pink); font: 700 1.35rem/1.2 "Caveat", cursive; }
-.play-doodle { position: absolute; z-index: 1; pointer-events: none; color: var(--hot-pink); line-height: 1; }
-.play-sparkle { top: -.55rem; right: -.9rem; font-size: 2rem; transform: rotate(12deg); }
-.play-heart { bottom: .1rem; right: -.8rem; font: 700 2rem/1 "Caveat", cursive; transform: rotate(15deg); }
 .manifest-back { display: none; }
 .manifest-img img { border-radius: 28px; transform: rotate(3deg); box-shadow: 0 25px 50px -20px rgba(46, 16, 101, .45); transition: transform .4s; }
 .manifest-img img:hover { transform: rotate(0) scale(1.03); }
