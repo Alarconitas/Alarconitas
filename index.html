@@ -11,6 +11,11 @@
   <meta property="og:url" content="https://www.alarconitas.com/" />
   <meta name="theme-color" content="#6b21a8" />
   <script>
+    if (window.location.hash === "#manifestation") {
+      document.documentElement.classList.add("manifestation-landing");
+    }
+  </script>
+  <script>
     (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
     new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
     j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
@@ -149,20 +154,26 @@
         <div class="manifest-text">
           <span data-es="🌙 Amor propio" class="tag tag-lilac">🌙 Self-love</span>
           <h2>Manifestation Notes</h2>
-          <p data-es="<em>Manifestation Notes</em> nació para recordarte que seguís creciendo, que sos capaz y que sos mágica. Pequeños mensajes de esperanza, amor y luz para acompañarte cada día."><em>Manifestation Notes</em> was created to remind you that you’re growing, capable, and magical. Little messages of hope, love, and light to accompany you every day.</p>
-          <blockquote data-es="Cada mensaje lleva un susurro que dice: <em>vos podés, te estás convirtiendo en todo lo que soñaste, y nunca habías estado tan lista.</em> ✨">Each message carries a whisper that says: <em>you’ve got this, you’re becoming everything you dreamed of, and you’ve never been this ready before.</em> ✨</blockquote>
           <div class="manifest-actions">
-            <a class="play-badge" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.jenn.manifestationnotes">
-              <img src="img/google-play-badge-1.png" alt="Get it on Google Play" data-es-alt="Disponible en Google Play" />
-            </a>
+            <div class="play-cta">
+              <span class="play-doodle play-sparkle" aria-hidden="true">✧</span>
+              <a class="play-badge" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.jenn.manifestationnotes">
+                <img src="img/google-play-badge-1.png" alt="Get it on Google Play" data-es-alt="Disponible en Google Play" />
+              </a>
+              <span class="play-nudge" data-es="¡Tocá aquí para descargar! ↗">Tap here to download! ↗</span>
+              <span class="play-doodle play-heart" aria-hidden="true">♡</span>
+            </div>
             <button data-es="Sacá una notita 💌" class="btn btn-ghost" id="note-btn" type="button">Pull a little note 💌</button>
           </div>
+          <p data-es="<em>Manifestation Notes</em> nació para recordarte que seguís creciendo, que sos capaz y que sos mágica. Pequeños mensajes de esperanza, amor y luz para acompañarte cada día."><em>Manifestation Notes</em> was created to remind you that you’re growing, capable, and magical. Little messages of hope, love, and light to accompany you every day.</p>
+          <blockquote data-es="Cada mensaje lleva un susurro que dice: <em>vos podés, te estás convirtiendo en todo lo que soñaste, y nunca habías estado tan lista.</em> ✨">Each message carries a whisper that says: <em>you’ve got this, you’re becoming everything you dreamed of, and you’ve never been this ready before.</em> ✨</blockquote>
           <p class="note-output" id="note-output" aria-live="polite"></p>
         </div>
         <div class="manifest-img">
           <img data-es-alt="Manifestation Notes: reconectá con vos" src="img/manifestation.png" alt="Manifestation Notes — Reconnect with yourself" loading="lazy" />
         </div>
       </div>
+      <a class="manifest-back" href="/">Alarconitas · Made with love by Jenn &amp; Alli</a>
     </section>
 
     <!-- CREATIVITY -->
